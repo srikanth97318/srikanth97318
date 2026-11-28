@@ -1,6 +1,6 @@
 <div align="center">
 <img src="assets/hero.svg" alt="SRI KANTH G" width="100%">
-<h1>Hi, I'm Sri Kanth G</h1>
+<h1>Hi, I'm Everything & Nothing</h1>
 <h3>AI Engineer · Agents, RAG and secure AI</h3>
 <a href="mailto:srikanth97318@gmail.com"><img src="https://img.shields.io/badge/Gmail-000000?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Gmail"></a>
 <a href="mailto:PES2UG24AM161@stu.pes.edu"><img src="https://img.shields.io/badge/PES%20Email-000000?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="PES Email"></a>
